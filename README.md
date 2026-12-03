@@ -21,6 +21,7 @@ File name	Purpose
 logic_gates.v	Logic-gate RTL
 logic_gates_tb.v	All input combinations and VCD generation
  # Verilog  Program
+```
 verilog // gedit basic_gates.v
 
 module basic_gates ( input wire a, input wire b, output wire y_and, output wire y_or, output wire y_not );
@@ -28,7 +29,9 @@ assign y_and = a & b;   // AND gate
 assign y_or  = a | b;   // OR gate
 assign y_not = ~a;      // NOT gate (inverter)
 endmodule
+```
 # **Test Bench Program**
+```
 module tb2;
 reg a, b;
 wire y_and, y_or, y_not;
@@ -59,7 +62,7 @@ initial begin
     #10; end
 
 endmodule
-
+```
 
 
  
