@@ -28,7 +28,6 @@ module basic_gates ( input wire a, input wire b, output wire y_and, output wire 
 assign y_and = a & b;   // AND gate
 assign y_or  = a | b;   // OR gate
 assign y_not = ~a;      // NOT gate (inverter)
-endmodule
 ```
 # **Test Bench Program**
 ```
@@ -59,8 +58,7 @@ initial begin
     a = 1; b = 1; #10;
 
     #10 $finish;
-    #10; end
-
+#10; end
 endmodule
 ```
 
